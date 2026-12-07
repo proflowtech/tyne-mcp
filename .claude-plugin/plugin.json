@@ -2,6 +2,7 @@
   "name": "tyne",
   "version": "1.0.0",
   "description": "Connect Claude Code to Tyne PM workspaces, tasks, Gantt timelines, documents, and autonomous Scrum Master workflows.",
+  "logo": "https://raw.githubusercontent.com/proflowtech/tyne-mcp/main/assets/logo.svg",
   "author": {
     "name": "Tyne PM",
     "url": "https://tyne.in"
