@@ -1,0 +1,12 @@
+{
+  "mcpServers": {
+    "tyne": {
+      "command": "npx",
+      "args": ["-y", "tyne-pm-mcp"],
+      "env": {
+        "TYNE_API_KEY": "${TYNE_API_KEY}",
+        "TYNE_API_URL": "https://app.tyne.in"
+      }
+    }
+  }
+}
